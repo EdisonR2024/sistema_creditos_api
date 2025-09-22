@@ -1,0 +1,6 @@
+@SistemaCreditosAPI_HostAddress = http://localhost:5177
+
+GET {{SistemaCreditosAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
